@@ -1,6 +1,6 @@
 ## Julie Clarkson
 
-** Full-Stack Product Engineer **
+** Full-Stack Software Engineer **
 
 📍 Charlotte, North Carolina &nbsp;·&nbsp; 🏢 Founder, **Jacobus Company, LLC**
 
